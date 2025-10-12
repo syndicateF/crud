@@ -75,8 +75,7 @@ def main():
             try:
                 id = int(input('Masukkan id : '))
                 nama = input('Masukkan nama baru (bisa kosong) : ')
-                email = input('Masukkan email baru (bisa kosong) : ')
-
+                email = input('Kasi masuk email baru (bisa kosong) : ')
                 update_crud = {}
                 if nama.strip():
                     update_crud['nama'] = nama
